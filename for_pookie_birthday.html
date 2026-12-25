@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160d19">
+<title>for my pookie ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400&family=Playfair+Display:ital,wght@0,500;1,500&family=Quicksand:wght@400;500;600;700&display=swap');
+:root{--wine:#641d2c;--red:#a53c50;--cream:#f4e8ce;--pink:#e9a6ad;--blue:#a9c9e4;--navy:#192c4d;--paper:#fff6e6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#160d19;color:var(--cream);font-family:'Quicksand',sans-serif;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(circle at 15% 15%,#652b43 0,transparent 35%),radial-gradient(circle at 85% 80%,#263d61 0,transparent 35%),#160d19}
+#decor{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:-1}
+.floating{position:absolute;opacity:.2;animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-17px) rotate(8deg)}}
+main{width:100%;min-height:100vh;padding:35px 17px 65px;display:flex;align-items:center;justify-content:center}
+.page{display:none;width:100%;max-width:490px;animation:enter .6s ease}
+.page.active{display:block}
+@keyframes enter{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+.topline{text-align:center;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:3px;color:var(--pink);margin-bottom:16px}
+.window{background:#f4e8ce;color:#4a2030;border:3px solid #d7b6a1;box-shadow:8px 8px 0 #00000055;overflow:hidden;border-radius:5px}
+.windowbar{background:#772c40;color:#f9e9d6;padding:10px 13px;font-family:'DM Mono',monospace;font-size:10px;display:flex;justify-content:space-between;border-bottom:3px solid #d7b6a1}
+.content{padding:30px 22px;text-align:center}
+h1,h2{font-family:'Playfair Display',serif;font-weight:500}
+h1{font-size:clamp(43px,12vw,66px);line-height:1.05;color:#70263b}
+h2{font-size:34px;color:#76283c;margin-bottom:15px}
+p{font-size:13px;line-height:1.9;color:#664b50}
+button{cursor:pointer;border:2px solid #68283b;background:#782d43;color:#fff0dc;padding:13px 21px;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1px;margin-top:22px;box-shadow:4px 4px 0 #c68e91;transition:.2s}
+button:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 #c68e91}
+button.blue{background:#294b72;border-color:#172e4b;box-shadow:4px 4px 0 #8eabc7}
+button.light{background:transparent;color:#76283c;box-shadow:none;margin-left:5px}
+.sticker{font-size:36px;margin:16px 0}
+.subtitle{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;color:#a66c73;margin:13px 0}
+.paper{background:var(--paper);color:#4b3340;padding:22px;margin:16px 0;text-align:left;border:1px dashed #bd8992;box-shadow:4px 5px 0 #0000001a;transform:rotate(-.5deg)}
+.paper:nth-child(even){transform:rotate(.7deg)}
+.paper h3{font-family:'Playfair Display',serif;font-size:22px;margin-bottom:10px;color:#752b42}
+.paper p{color:#674e54}
+.bluepaper{background:#dce8ef;border-color:#8ba9c3}
+.bluepaper h3{color:#294b72}
+.bluepaper p{color:#354b62}
+.tag{display:inline-block;background:#e8b4b0;color:#63283b;padding:6px 10px;font-family:'DM Mono',monospace;font-size:9px;transform:rotate(-3deg);margin:10px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:17px 0}
+.tile{min-height:125px;background:#dce8ef;color:#253d59;padding:16px 11px;border:2px solid #91abc0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;transform:rotate(-1deg)}
+.tile:nth-child(even){background:#f2d5d0;color:#76283c;border-color:#c68f91;transform:rotate(1deg)}
+.tile span{font-size:25px}.tile small{font-size:11px;line-height:1.6}
+.envelope{width:190px;height:130px;margin:30px auto;background:#a9c9e4;position:relative;cursor:pointer;box-shadow:0 7px 22px #0005;border:2px solid #d8e3e8}
+.envelope:before{content:"";position:absolute;top:0;left:0;border-left:94px solid transparent;border-right:94px solid transparent;border-top:75px solid #e5eff3}
+.envelope:after{content:"♡";position:absolute;top:47px;left:78px;color:#76283c;font-size:32px}
+.finalletter{background:#fff5df;color:#672b3d;padding:25px 20px;border:2px solid #d4b99e;box-shadow:5px 5px 0 #0004;text-align:left}
+.finalletter p{font-family:'Playfair Display',serif;font-size:17px;line-height:1.9;color:#583b48}
+.finalletter .sign{text-align:right;margin-top:25px;font-style:italic;color:#8b3d54}
+footer{position:fixed;bottom:0;left:0;width:100%;text-align:center;padding:12px;color:#d6aab0;background:#160d19d9;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:3px}
+@media(max-width:370px){.content{padding:23px 15px}.grid{gap:8px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="decor"></div>
+<main>
+<section class="page active" id="page1">
+<div class="topline">✦ A VERY IMPORTANT INTERNET EVENT ✦</div>
+<div class="window"><div class="windowbar"><span>POOKIE.EXE</span><span>♡ ✕</span></div>
+<div class="content">
+<div class="sticker">🎧 🧸 💌</div><div class="subtitle">A LITTLE SOMETHING FOR SOMEONE</div>
+<h1>Happy<br>Birthday,<br>Pookie!</h1>
+<div class="tag">★ DECEMBER 28 ★</div>
+<p>This website was created for a certain someone who has somehow become one of my favourite notifications.</p>
+<button onclick="go(2)">OPEN YOUR GIFT ♡</button>
+</div></div>
+<div class="topline" style="margin-top:20px">BEST VIEWED WITH A LITTLE CURIOSITY</div>
+</section>
+
+<section class="page" id="page2">
+<div class="topline">✦ THE LITTLE ARCHIVE ✦</div>
+<div class="window"><div class="windowbar"><span>OUR LITTLE CORNER</span><span>01 / 05</span></div>
+<div class="content">
+<h2>Where do I even begin?</h2>
+<p>I could write about a hundred things, but somehow they all come down to one simple thought:</p>
+<div class="paper"><h3>I'm glad it's you.</h3><p>I'm glad that somewhere along the way, two random people ended up talking, sharing nonsense, laughing at things nobody else would understand, and making a little world of their own.</p></div>
+<div class="sticker">📼 ✦ 💿</div>
+<p>So here's a tiny collection of things I appreciate about our little corner of the internet.</p>
+<button onclick="go(3)">NEXT PAGE →</button>
+</div></div></section>
+
+<section class="page" id="page3">
+<div class="topline">✦ THE THINGS I KEEP ✦</div>
+<div class="window"><div class="windowbar"><span>MEMORIES.DOC</span><span>02 / 05</span></div>
+<div class="content">
+<h2>Little things.</h2><p>Some moments are small, but they stay.</p>
+<div class="grid">
+<div class="tile"><span>💬</span><small>Every random message, even the most ridiculous ones.</small></div>
+<div class="tile"><span>🕰️</span><small>Every minute that somehow turns into hours.</small></div>
+<div class="tile"><span>🎀</span><small>Our sticker wars and completely unserious conversations.</small></div>
+<div class="tile"><span>🧸</span><small>The little things you tell me, even when they're nothing special.</small></div>
+</div>
+<div class="paper bluepaper"><h3>One of my favourite things?</h3><p>How we can go from a normal conversation to absolute chaos in approximately three seconds.</p></div>
+<p>Two professionally unserious weirdos. A questionable amount of chaos. Somehow, it works.</p>
+<button onclick="go(4)">THERE'S MORE ♡</button>
+</div></div></section>
+
+<section class="page" id="page4">
+<div class="topline">✦ A THOUGHT I'VE HAD ✦</div>
+<div class="window"><div class="windowbar"><span>UNSENT.TXT</span><span>03 / 05</span></div>
+<div class="content">
+<div class="sticker">🌙 🪐 ⭐</div><h2>Across the distance.</h2>
+<div class="paper bluepaper"><p>It's a little funny how someone can be so far away, yet become part of your everyday life.</p><br><p>I genuinely hope that one day, we get to meet in person. Not through a screen, not through messages, but actually get to sit somewhere and talk until we run out of things to say.</p></div>
+<div class="paper"><h3>And honestly...</h3><p>I don't think you realise just how much I appreciate having you around. You're not just another notification on my phone.</p></div>
+<p>Some people are worth the distance.</p>
+<button onclick="go(5)">OPEN THE LAST LETTER →</button>
+</div></div></section>
+
+<section class="page" id="page5">
+<div class="topline">✦ A LETTER FOR YOU ✦</div>
+<div class="window"><div class="windowbar"><span>PRIVATE LETTER ♡</span><span>04 / 05</span></div>
+<div class="content">
+<p>There's something waiting for you.</p>
+<div class="envelope" role="button" tabindex="0" aria-label="Open the letter" onclick="revealLetter()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();revealLetter()}"></div>
+<p class="subtitle">CLICK THE ENVELOPE TO UNLOCK</p>
+<div id="letter" style="display:none">
+<div class="finalletter">
+<h2 style="font-size:29px">Dear Pookie,</h2>
+<p>Happy birthday, you absolute menace.</p><br>
+<p>I hope this new chapter brings you happiness, opportunities, good memories, and all the little things that make life worth looking forward to.</p><br>
+<p>Thank you for every message, every random conversation, every ridiculous joke, and every little moment we've shared. Even the ordinary days became a little more interesting because you were in them.</p><br>
+<p>I sometimes think about how many tiny moments make up what we have: every minute spent chatting, every silly message, every time one of us starts a conversation for absolutely no reason. I wouldn't trade that collection of little things for anything ordinary.</p><br>
+<p>I wish I could give you this in person. Maybe someday, we'll look back at these conversations and laugh about how everything started through a screen.</p><br>
+<p>And just so we're clear: you have a rather special place in my little universe. You're someone I look forward to hearing from, someone who makes me smile at the most random times, and someone I'm genuinely glad I met.</p><br>
+<p>Stay chaotic. Stay wonderful. And please never lose that ridiculous personality of yours.</p>
+<p class="sign">With lots of affection,<br>someone who is very glad to know you. ♡</p>
+</div>
+<div class="sticker">🎂 💌 🧸</div>
+<p>Happy birthday once again, Pookie. The universe did something right when it brought you into my orbit.</p>
+<button onclick="go(6)">ONE LAST SURPRISE ✦</button>
+</div>
+</div></div></section>
+
+<section class="page" id="page6">
+<div class="topline">✦ END OF TRANSMISSION ✦</div>
+<div class="window"><div class="windowbar"><span>POOKIE_IS_SPECIAL.EXE</span><span>♡</span></div>
+<div class="content">
+<div class="sticker" style="font-size:55px">🪐💗</div>
+<h1 style="font-size:53px">To more<br>memories.</h1>
+<div class="tag">YOU ARE A FAVOURITE HUMAN.</div>
+<p>Here's to more late conversations, more nonsense, more laughter, and hopefully one day... a real-life meeting.</p>
+<div class="paper bluepaper" style="text-align:center"><h3>One final reminder:</h3><p>You are appreciated more than this tiny website could ever explain.</p></div>
+<p style="font-family:'Playfair Display';font-size:20px;color:#76283c">Happy Birthday, Pookie. ♡</p>
+<button onclick="go(1)">REPLAY OUR LITTLE UNIVERSE</button>
+</div></div></section>
+</main>
+<footer>MADE WITH AFFECTION & A QUESTIONABLE AMOUNT OF CHAOS ♡</footer>
+<script>
+const decor=document.getElementById("decor");
+const stickers=["♡","✦","★","🎀","✧","☾","⋆","💿"];
+for(let i=0;i<30;i++){
+ const item=document.createElement("span");
+ item.className="floating";
+ item.textContent=stickers[Math.floor(Math.random()*stickers.length)];
+ item.style.left=Math.random()*100+"%";
+ item.style.top=Math.random()*100+"%";
+ item.style.fontSize=(12+Math.random()*20)+"px";
+ item.style.animationDelay=Math.random()*5+"s";
+ decor.appendChild(item);
+}
+function go(number){
+ document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+ document.getElementById("page"+number).classList.add("active");
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function revealLetter(){
+ const letter=document.getElementById("letter");
+ letter.style.display="block";
+ letter.scrollIntoView({behavior:"smooth",block:"nearest"});
+}
+</script>
+</body>
+</html>
